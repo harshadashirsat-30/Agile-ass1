@@ -1,6 +1,6 @@
-# Agile Team Mini Project
+# FIle Handling System
 ## Project Description
-This project is developed as part of an Agile practical assignment to understand team collaboration and version control.
+A file handling 
 
 ##Team Members
 -Raut Poonam 
